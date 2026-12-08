@@ -5,8 +5,8 @@ import open_clip
 
 
 def load_model(
-    model_name: str = "ViT-H-14-worldwide-quickgelu",
-    pretrained: str = "metaclip2_worldwide"
+    model_name: str = "ViT-L-14-quickgelu",
+    pretrained: str = "metaclip_fullcc"
 ):
     """
     Load MetaCLIP2 model, preprocessing, and tokenizer.
